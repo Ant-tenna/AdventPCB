@@ -10,7 +10,7 @@ An NFC Business card PCB made in kiCAD for Hack Club's Advent Event. The NFC Tag
 
 | Component | Value | Quantity |
 |------|-------|----------|
-| NT3H2111W0FHKH | - | 1 |
+| NFC antenna | NT3H2111W0FHKH | 1 |
 | LED | - | 1 |
 | capacitor |(220n) | 1 |
 | Resistor | 47Ω | 1 |
