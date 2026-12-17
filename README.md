@@ -1,6 +1,6 @@
 # Antoni's epic NFC Business card PCB
 
-An NFC Business card PCB made in kiCAD for Hack Club's Advent Event. The NFC Tag is supposed to take them to my personal website (notfinished but i can dream). I made it so the shape of the pcb matches the drawing of my inklingsona lol, it was kinda tricky to do the art because i dont have much experience with vector drawing on inkscape, but it turned ok,,, ithink. It also has a small LED on it, and the silkscreen art features some of my info and small doodles.
+An NFC business card PCB, designed in KiCad and Inkscape for Hack Club's Advent event. Features a custom board outline, silkscreen doodles, an onboard LED, and an NFC tag linking to my personal site. (Not finished yet lol) I made it so the shape of the PCB matches the drawing of my inklingsona on it, it was kinda tricky to do the art because i dont have much experience with vector drawing on inkscape, but it turned ok,,, ithink.
 
 ## BOM
 
